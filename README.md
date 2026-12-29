@@ -13,7 +13,7 @@
 
 ## Установка
 
-1. Скачайте `feedwall_v1.0.0.zip` со страницы [релизов](https://github.com/StudiaHive/FeedWall/releases/latest).
+1. Скачайте `feedwall_v1.0.0.zip` со страницы [релизов](https://github.com/StudiaHive/FeedWall1/releases/latest).
 2. Распакуйте архив **в корень сайта**. Структура архива повторяет структуру сайта: `components/`, `admin/`, `modules/`, `plugins/`, `languages/`, `templates/_default_/`.
 3. В админке откройте **Дополнения → Установить компоненты** и установите «Лента и стена (feed-wall)».
    Прямая ссылка: `/admin/index.php?view=install&do=component`.
